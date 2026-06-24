@@ -1,0 +1,29 @@
+<column-set mobile-gutter="2rem"><column-unit slot="0" span="5"><span class="cover" style="line-height: 1.2; --font-scale: 1.37;"><a href="menu" rel="history" style="line-height: 1.2; --font-scale: 3;" class=""></a><span style="--font-scale: 3;">Tina Wu<br>
+</span><br>
+<br>
+<span style="line-height: 1.2; --font-scale: 1.37;">Born in Taipei in 2002. <br>
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>Gen Z, though often out of step with trends, <br>perhaps having an old soul.<br>
+
+<span style="color: rgb(239, 229, 155);">MENU &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a class="icon-link" href="#" rel="close-overlay"><text-icon icon="close-1"></text-icon></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><column-set gutter="1" mobile-stack="false"><column-unit slot="0" span="10"></column-unit><column-unit slot="1" span="2"><div style="text-align: right"><span style="color: rgb(239, 229, 155);"></span></div></column-unit></column-set><span style="color: rgba(255, 255, 255, 0.75);"><br>
+
+</span><column-set gutter="0.5rem" mobile-stack="false"><column-unit slot="0" span="4"><hr><span style="color: rgb(239, 229, 155); --font-scale: 0.88;">Project<br>
+
+<column-set gutter="0.5rem" mobile-hide-empty="false" mobile-stack="false"><column-unit slot="0" span="2"><div style="text-align: left"><span style="color: rgba(0, 0, 0, 0.75);">■ &nbsp;2026</span></div></column-unit><column-unit slot="1" span="8"><span style="color: rgba(0, 0, 0, 0.75);">Isolario #1</span></column-unit><column-unit slot="2" span="2"><div style="text-align: right"><span style="color: rgba(16, 26, 100, 0.25);"><a href="menu" rel="history" class="">More &nbsp;→</a></span></div></column-unit></column-set><br>
+<br>
+<gallery-slideshow autoplay="false" disable-zoom="true" limit-by="height" mobile-limit-by="width" navigation="cursor-zones" transition-speed="0.1"><media-item autoplay="true" browser-default="true" class="" height="1080" limit-by="width" loop="true" muted="true" rotation="0" scale="100" src="https://freight.cargo.site/original/i/H3001157308014450990002695833486/Project--1-preview.mp4" width="1920" slot="slot-0"><figcaption class="caption" slot="caption"><span style="--font-scale: 2;">01/06</span></figcaption></media-item><media-item class="" hash="P3001183925946726334011005208462" limit-by="width" rotation="0" scale="100" slot="slot-1"><figcaption class="caption" slot="caption"><span style="--font-scale: 2;">02/06</span></figcaption></media-item><media-item class="" hash="H3001184660717436278009865176974" limit-by="width" rotation="0" scale="100" slot="slot-2"><figcaption class="caption" slot="caption"><span style="--font-scale: 2;">03/06</span></figcaption></media-item><media-item class="" hash="G3001184797407809864197642651534" limit-by="width" rotation="0" scale="100" slot="slot-3"><figcaption class="caption" slot="caption"><span style="--font-scale: 2;">04/06</span></figcaption></media-item><media-item class="" hash="O3001184867616117808736196102030" limit-by="width" rotation="0" scale="100" slot="slot-4"><figcaption class="caption" slot="caption"><span style="--font-scale: 2;">05/06</span></figcaption></media-item><media-item class="" hash="Z3001184928545713484198845089678" limit-by="width" rotation="0" scale="100" slot="slot-5"><figcaption class="caption" slot="caption"><span style="--font-scale: 2;">06/06</span></figcaption></media-item></gallery-slideshow><br>
+<br>
+<br>
+
+<column-set gutter="1" mobile-stack="false"><column-unit slot="0" span="10">■ &nbsp;Isolario #1</column-unit><column-unit slot="1" span="2"><div style="text-align: right"><a href="#" rel="close-overlay"></a></div></column-unit></column-set>
+<br>
+<gallery-grid gutter="0.5rem" horizontal-align="right" mobile-gutter="1rem"><media-item class="zoomable" hash="Y2779300063817482557287570014503" height="2000" width="3000" slot="row-0-0 first-row first-in-row"></media-item><media-item class="zoomable" hash="Y2779300063817482557287570014503" height="2000" width="3000" slot="row-0-1 first-row last-in-row"></media-item></gallery-grid>
+<column-set gutter="0.5rem" mobile-stack="false"><column-unit slot="0" span="4"><hr>Details<br>
+<br>
+Paperback Book<br>192pp, 20 x 30cm<br>Edition of 300<br>Printed by Lorem<br>2045</column-unit><column-unit slot="1" span="8"><hr>Overview<br>
+<br>
+
+<column-set gutter="0.5rem" mobile-gutter="2rem" mobile-hide-empty="false" mobile-stack="true"><column-unit slot="0" span="4"><media-item class="zoomable" hash="I3001233408452260344345156650894" limit-by="width" scale="71.4%"></media-item></column-unit><column-unit slot="1" span="8"><h2>
+
+<column-set gutter="0.5rem" mobile-hide-empty="false" mobile-stack="false"><column-unit slot="0"><div style="text-align: left">&nbsp; &nbsp; &nbsp; <digital-clock pad-hour="false" pad-minute="true" pad-second="true" timezone="-8" twentyfour-hour="false" value="{hour}:{minute}:{second} {period}"></digital-clock>&nbsp;</div></column-unit><column-unit slot="1">© 2026</column-unit><column-unit slot="2"></column-unit></column-set>
+
+<column-set gutter="0.5rem" mobile-stack="false"><column-unit slot="0"><div style="text-align: left">■</div></column-unit><column-unit slot="1"><div style="text-align: right">■</div></column-unit></column-set>
